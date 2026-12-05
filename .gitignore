@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Secrets - never commit credentials
+.env
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Large raw datasets (download them yourself, see README)
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated files (re-create with: python run_pipeline.py)
+data/processed/*
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
