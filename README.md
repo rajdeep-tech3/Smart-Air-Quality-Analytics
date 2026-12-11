@@ -206,4 +206,4 @@ Rajdeep Singh - B.Tech CSE (AI & ML) · https://www.linkedin.com/in/rajdeepsingh
 
 ## 21. License
 
-MIT License - see [LICENSE](LICENSE). Replace `[Your Name]` in the license file with your name.
+MIT License - see [LICENSE](LICENSE).
