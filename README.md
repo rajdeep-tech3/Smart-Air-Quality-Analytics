@@ -202,8 +202,7 @@ git push -u origin main
 (re-create them with `python run_pipeline.py`).
 
 ## 20. Author
-
-**[Your Name]** - B.Tech CSE (AI & ML) · [LinkedIn / GitHub link] · [Email]
+Rajdeep Singh - B.Tech CSE (AI & ML) · https://www.linkedin.com/in/rajdeepsingh123 · rajdeep90416mahi@gmail.com
 
 ## 21. License
 
